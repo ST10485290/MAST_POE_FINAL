@@ -1,4 +1,4 @@
-# MAST_POE_FI# Chef's Menu Pro 
+# MAST_POE_ Chef's Menu
 
 A comprehensive restaurant menu management application built with React and TypeScript.
 
